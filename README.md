@@ -1,97 +1,124 @@
-<!-- Header Banner -->
-<h1 align="center">👋 Hey there, I'm Apurba Khanra</h1>
-<h3 align="center">A Passionate Developer | Learner | Tech Enthusiast</h3>
+# 👋 Hi, I'm Apurba Khanra
+
+### Software Engineer | Full-Stack Developer | Flutter Developer | AI Enthusiast
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Digital+Products+That+Matter;Developing+Scalable+Web+%26+Mobile+Applications;Full-Stack+Development+%7C+Flutter+%7C+Python;Turning+Ideas+Into+Real-World+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=Building+Digital+Products+That+Matter;Developing+Scalable+Web+%26+Mobile+Applications;Full-Stack+Development+%7C+Flutter+%7C+Python;Turning+Ideas+Into+Real-World+Solutions)" alt="Typing SVG" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="mailto\:dev.apurba\@hotmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/apurba-khanra-2b556417b/](https://www.linkedin.com/in/apurba-khanra-2b556417b/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Apurba-Khanra1999](https://github.com/Apurba-Khanra1999)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 💫 About Me
-- 🔭 Currently sharpening my **skills** and building cool projects.  
-- 🌱 Exploring more about **Flutter, App Development, AI, ML, and Data Science**.  
-- 🤝 Open to collaborating on **exciting tech projects** and learning new things.  
-- 💬 Ask me about **anything tech-related** — I love sharing knowledge.  
-- 📫 Reach me at: **dev.apurba@hotmail.com**
+## 🚀 About Me
+
+I'm a software developer passionate about engineering digital products, building scalable applications, and solving real-world problems through technology.
+
+I specialize in **full-stack development, mobile application development, and modern web technologies**, combining strong programming fundamentals with AI-assisted development workflows to accelerate product development and deliver efficient solutions.
+
+- 💻 Building responsive websites, full-stack applications, and cross-platform mobile apps.
+- 📱 Developing mobile applications using Flutter.
+- ⚙️ Working with Python, Django, JavaScript, PHP, and modern web technologies.
+- 🤖 Exploring AI, Machine Learning, and AI-powered application development.
+- 🎨 Passionate about clean architecture, intuitive UI/UX, and performance optimization.
+- 🤝 Open to interesting collaborations, innovative projects, and professional opportunities.
+
+**My philosophy:** Build with purpose. Design with clarity. Develop for impact.
 
 ---
 
-## 🌐 Connect with Me
-<p align="center">
-<a href="https://www.facebook.com/profile.php?id=100009747586288"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" /></a>
-<a href="https://instagram.com/apurba_khanra"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/apurba-khanra-2b556417b/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-<a href="https://medium.com/@apurbakhanra"><img src="https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white" /></a>
-<a href="https://pinterest.com/apurbakra"><img src="https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white" /></a>
-<a href="https://quora.com/profile/Apurba-Khanra"><img src="https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white" /></a>
-<a href="https://twitter.com/ApurbaKhanra199"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white" /></a>
-</p>
+## 🛠️ Technical Expertise
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,python,java,php,js,html,css](https://skillicons.dev/icons?i=c,python,java,php,js,html,css)" />
+\</p>
+
+### ⚡ Frameworks & Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,django,nodejs,dotnet,vue,nuxt,bootstrap,tailwind](https://skillicons.dev/icons?i=flutter,dart,django,nodejs,dotnet,vue,nuxt,bootstrap,tailwind)" />
+\</p>
+
+### 🗄️ Databases & Backend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,postgres,redis](https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,postgres,redis)" />
+\</p>
+
+### 🤖 AI, Machine Learning & Data Science
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,python](https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,python)" />
+\</p>
+
+**Libraries & Tools:** NumPy · Pandas · SciPy · Keras · Plotly · Scikit-learn
+
+### 🎨 UI/UX & Design
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,photoshop,illustrator,canva](https://skillicons.dev/icons?i=figma,photoshop,illustrator,canva)" />
+\</p>
+
+### 🔧 Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,vercel,wordpress](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,vercel,wordpress)" />
+\</p>
 
 ---
 
-## 💻 Tech Stack
-<p align="center">
-  
-**Languages & Frameworks**  
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white) 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)  
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) 
-![Apache Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+## 💡 What I Build
 
-**Databases**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/MySQL-00f?style=flat-square&logo=mysql&logoColor=white) 
-![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) 
-
-**AI & Data Science**  
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=flat-square&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=TensorFlow&logoColor=white) 
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) 
-![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)  
-
-**Design Tools**  
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=Canva&logoColor=white) 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</p>
+| Area                     | Expertise                                                       |
+| ------------------------ | --------------------------------------------------------------- |
+| 🌐 Web Development       | Responsive websites, full-stack applications, REST APIs         |
+| 📱 Mobile Development    | Cross-platform Android & iOS applications using Flutter         |
+| ⚙️ Backend Engineering   | Server-side logic, API development, database integration        |
+| 🤖 AI & Machine Learning | Predictive models, data analysis, AI-powered applications       |
+| 🎨 UI/UX Development     | Modern interfaces, responsive layouts, user-focused experiences |
+| 🚀 Product Development   | MVP development, SaaS applications, AI-assisted workflows       |
 
 ---
 
-## 📊 GitHub Analytics
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Apurba-Khanra1999&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="150" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Apurba-Khanra1999&theme=radical&hide_border=true" height="150" />
-</p>
+## 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apurba-Khanra1999&theme=radical&hide_border=true&layout=compact" height="150" />
-</p>
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Apurba-Khanra1999&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Apurba-Khanra1999\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
+&#x20; \<img height="170" src="[https://github-readme-streak-stats.herokuapp.com/?user=Apurba-Khanra1999&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Apurba-Khanra1999\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
 
----
-
-## ✍️ Random Dev Quote
-<p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
-</p>
+\<p align="center">
+&#x20; \<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Apurba-Khanra1999&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Apurba-Khanra1999\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" />
+\</p>
 
 ---
 
-## 👀 Profile Visitors
-<p align="center">
-<img src="https://visitcount.itsvg.in/api?id=Apurba-Khanra1999&icon=8&color=0" />
-</p>
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Apurba-Khanra1999&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Apurba-Khanra1999\&theme=github-compact\&hide_border=true\&area=true)" width="100%" />
+\</p>
 
 ---
 
-## 💰 Support My Work
-<p align="center">
-<a href="https://buymeacoffee.com/apurba"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
-<a href="https://ko-fi.com/X8X8F8G89"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
-</p>
+## 🌐 Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/apurba-khanra-2b556417b/](https://www.linkedin.com/in/apurba-khanra-2b556417b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.facebook.com/profile.php?id=100009747586288](https://www.facebook.com/profile.php?id=100009747586288)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/apurba_khanra](https://instagram.com/apurba_khanra)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=flat-square\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://medium.com/@apurbakhanra](https://medium.com/@apurbakhanra)">     \<img src="[https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-12100E?style=flat-square\&logo=medium\&logoColor=white)" />   \</a>   \<a href="[https://twitter.com/ApurbaKhanra199](https://twitter.com/ApurbaKhanra199)">     \<img src="[https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=flat-square\&logo=x\&logoColor=white)" />   \</a>   \<a href="[https://quora.com/profile/Apurba-Khanra](https://quora.com/profile/Apurba-Khanra)">     \<img src="[https://img.shields.io/badge/Quora-B92B27?style=flat-square&logo=quora&logoColor=white](https://img.shields.io/badge/Quora-B92B27?style=flat-square\&logo=quora\&logoColor=white)" />   \</a>   \<a href="mailto\:dev.apurba\@hotmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<b>💬 Have an idea? Let's build something meaningful together.\</b>   \<br/>   \<i>Thanks for visiting my GitHub profile!\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Apurba-Khanra1999&label=PROFILE%20VIEWS&color=0A66C2&style=flat-square](https://komarev.com/ghpvc/?username=Apurba-Khanra1999\&label=PROFILE%20VIEWS\&color=0A66C2\&style=flat-square)" /> \</p>
